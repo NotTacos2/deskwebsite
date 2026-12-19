@@ -167,7 +167,8 @@ figcaption {
     padding-top: 30px;
 }
 
-#top-drawer:hover {
+#top-drawer:hover,
+#top-drawer:focus-within {
     transform: translateY(-135px);
 }
 
@@ -180,7 +181,8 @@ figcaption {
     padding-right: 32px;
 }
 
-#left-drawer:hover {
+#left-drawer:hover,
+#left-drawer:focus-within {
     transform: translateX(-165px);
 }
 
@@ -193,7 +195,8 @@ figcaption {
     padding-right: 32px;
 }
 
-#right-drawer:hover {
+#right-drawer:hover,
+#right-drawer:focus-within {
     transform: translateX(165px);
 }
 
@@ -205,6 +208,7 @@ figcaption {
     padding-top: 30px;
 }
 
-#bottom-drawer:hover {
+#bottom-drawer:hover,
+#bottom-drawer:focus-within {
     transform: translateY(135px);
 }
